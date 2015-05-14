@@ -1,4 +1,4 @@
-# What is JRune
+# What is JRune?
 JRune is a game engine for Java games. It is created to be used for the creation of role-playing games but as it is a very basic engine it may be used for more than that. In its current state (0.0.1 alpha) it can be used to create games that are based on two-dimensional maps with a Cartesian coordinate system as their backbone.  
 
 ## No Visual Output - I am blind!
@@ -10,4 +10,12 @@ In the beginning JRune was started to be the central nervous system of ROUGE- an
 ## Core Focus
 In its basic functionality JRune focuses to provide an engine for role-playing games of any kind. You may still use it to implement other games, but all design decisions and implementations will be made with the idea of an RPG driving it.
 
-# 
+# Subsystem Overview
+The engine provides multiple areas of functionality that are divided into different subsystems. Those do work together to provide you a fully functional game engine. To get more information about the different aspects see their documentation pages.
+
+The following subsystems are provided by release 0.0.1 (alpha).
+
+## Entity Management
+Every object that appears in your game is represented as an entity within the engine. These entities may be characters like monsters the player has to defeat or objects he or she can use. Every game object is based on multiple properties that define it. The engine lets you manage the creation, instantiation and modification of these entities.
+
+## Scripting
